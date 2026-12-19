@@ -48,6 +48,7 @@
 - [clash](#clash)
 - [claude](#claude)
 - [claude-code](#claude-code)
+- [claude-code-skills](#claude-code-skills)
 - [claude-skills](#claude-skills)
 - [cli](#cli)
 - [cloud](#cloud)
@@ -449,6 +450,7 @@
 
 ## android 
 
+- [muhammadaasim/bootstick](https://github.com/muhammadaasim/bootstick) - Turn your rooted Android phone into a bootable USB drive: boot any PC from an ISO, no USB stick. Open-source DriveDroid alternative for KernelSU, Magisk and APatch.
 - [keymapperorg/KeyMapper](https://github.com/keymapperorg/KeyMapper) - An Android app to remap the buttons on your devices
 - [MehmetCanWT/sonata](https://github.com/MehmetCanWT/sonata) - Cross-platform music player for Android, Linux Desktop & Terminal — powered by Rust. Liquid Glass UI, animated covers, word-synced lyrics, Hi-Fi audio & offline downloads.
 - [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram) - HushGram v0.0.26: Morphe patches for Instagram that hide ads, suggested posts and much more. 217 patches for Instagram 459.0.0.47.68.
@@ -488,7 +490,6 @@
 - [hddq/magisk-cromite-webview](https://github.com/hddq/magisk-cromite-webview) - Magisk/KernelSU module that automatically replaces Android System WebView with Cromite. Auto-built daily via GitHub Actions.
 - [jojodogm-ctrl/emufii](https://github.com/jojodogm-ctrl/emufii) - One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII.
 - [WaEnhancerX/WaEnhancer](https://github.com/WaEnhancerX/WaEnhancer) - WhatsApp tools for Android
-- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.
 - [Victor-root/Omnify](https://github.com/Victor-root/Omnify) - Beyond F-Droid: install and auto-update apps straight from GitHub, GitLab, Codeberg and self-hosted forges.
 - [Leviidev/Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -550,6 +551,7 @@
 - [lepras/bankingAOSP](https://github.com/lepras/bankingAOSP) - Run banking apps on Custom Android OS's
 - [GrapheneOS/Vanadium](https://github.com/GrapheneOS/Vanadium) - Privacy and security enhanced releases of Chromium for GrapheneOS. Vanadium provides the WebView and standard user-facing browser on GrapheneOS. It depends on hardening in other GrapheneOS repositorie
 - [Jipok/website-to-apk](https://github.com/Jipok/website-to-apk) - Easy create Android app for website. Wrapper for WebView with userscripts
+- [bennybar/LuliReddit](https://github.com/bennybar/LuliReddit) - 
 - [kaleedtc/Nitterium](https://github.com/kaleedtc/Nitterium) - An Android app for Nitter and Teapot, with local subscriptions, grouped feeds, and no Twitter/X account required.
 - [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) - APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.
 - [DUpdateSystem/UpgradeAll](https://github.com/DUpdateSystem/UpgradeAll) - Check updates for Android apps, Magisk modules and more!
@@ -1282,12 +1284,17 @@
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - [onlook-dev/onlook](https://github.com/onlook-dev/onlook) - The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers an
 
+## claude-code-skills 
+
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
 ## claude-skills 
 
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 
 ## cli 
 
+- [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
 - [onkarbadve/agy-auto](https://github.com/onkarbadve/agy-auto) - Auto-permission engine for Antigravity CLI (agy): deterministic AST parser + LLM classifier
 - [tembo/voxl](https://github.com/tembo/voxl) - extremely fast web remote desktop streaming
@@ -1931,7 +1938,6 @@
 
 ## embedded 
 
-- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.
 - [GhostESP-Revival/GhostESP](https://github.com/GhostESP-Revival/GhostESP) - The open-source wireless research platform for ESP32.
 
 ## emoji 
@@ -1954,7 +1960,7 @@
 - [reveny/Android-Device-Trust](https://github.com/reveny/Android-Device-Trust) - Android device attestation and fingerprinting tool
 - [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) - A PlayStation 5 emulator for Windows and Linux.
 - [Jonathan8520/FlashNX](https://github.com/Jonathan8520/FlashNX) - Homebrew Flash player for Nintendo Switch (.nro). Play your .swf games from the SD card. Powered by Ruffle.
-- [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) - a proof-of-concept project for a possible Nintendo Switch 2 emulator.
+- [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) - a proof-of-concept project for a Nintendo Switch 2 emulator.
 - [budtmo/docker-android](https://github.com/budtmo/docker-android) - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
 - [FEX-Emu/FEX](https://github.com/FEX-Emu/FEX) - A fast usermode x86 and x86-64 emulator for Arm64 Linux
 - [harryjph/android-auto-headunit](https://github.com/harryjph/android-auto-headunit) - Android Auto Headunit Emulator
@@ -2205,6 +2211,7 @@
 
 ## git 
 
+- [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [sharkdp/bat](https://github.com/sharkdp/bat) - A cat(1) clone with wings.
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD
 - [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders.
@@ -2375,6 +2382,7 @@
 
 ## hacking 
 
+- [liamg/traitor](https://github.com/liamg/traitor) - :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock
 - [devploit/awesome-ctf-resources](https://github.com/devploit/awesome-ctf-resources) - Awesome CTF resources: curated list of Capture The Flag tools, platforms, frameworks, writeups and courses for beginner and experienced players 🚩
 - [v4resk/red-book](https://github.com/v4resk/red-book) - The Red-book: The  Art of Offensive CyberSecurity
 - [daffainfo/AllAboutBugBounty](https://github.com/daffainfo/AllAboutBugBounty) - All about bug bounty (bypasses, payloads, and etc)
@@ -2689,7 +2697,6 @@
 - [Floppikrob/ios-galaxy-s8](https://github.com/Floppikrob/ios-galaxy-s8) - iOS 16.7 on the Samsung Galaxy S8 (SM-G950F, Exynos 8895): XNU port, boots to the iOS lock screen
 - [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) - Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own gam
 - [mvt-project/mvt](https://github.com/mvt-project/mvt) - MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.
-- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.
 - [Leviidev/Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
 - [ChefKissInc/Inferno](https://github.com/ChefKissInc/Inferno) - moved to https://git.chefkiss.dev/AppleHax/Inferno
 - [MakrSas/Inferno-iOS](https://github.com/MakrSas/Inferno-iOS) - An emulated iPhone 11 running iOS 14, as an app on a real iPhone. Unofficial, built on Inferno.
@@ -2820,6 +2827,7 @@
 
 ## jetpack-compose 
 
+- [muhammadaasim/bootstick](https://github.com/muhammadaasim/bootstick) - Turn your rooted Android phone into a bootable USB drive: boot any PC from an ISO, no USB stick. Open-source DriveDroid alternative for KernelSU, Magisk and APatch.
 - [MehmetCanWT/sonata](https://github.com/MehmetCanWT/sonata) - Cross-platform music player for Android, Linux Desktop & Terminal — powered by Rust. Liquid Glass UI, animated covers, word-synced lyrics, Hi-Fi audio & offline downloads.
 - [Yigder/Prism](https://github.com/Yigder/Prism) - Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
 - [chmouel/liseur](https://github.com/chmouel/liseur) - Open-source EPUB reader and remote library client for Android, with a Kindle-inspired reading experience
@@ -2840,6 +2848,7 @@
 - [marlboro-advance/mpvEx](https://github.com/marlboro-advance/mpvEx) - A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt
 - [LibreFitOrg/LibreFit](https://github.com/LibreFitOrg/LibreFit) - The free and private workout tracker
 - [GeorgeClensy/Escape-Launcher](https://github.com/GeorgeClensy/Escape-Launcher) - A minimalist android launcher to help you quit your phone addiction
+- [bennybar/LuliReddit](https://github.com/bennybar/LuliReddit) - 
 - [kaleedtc/Nitterium](https://github.com/kaleedtc/Nitterium) - An Android app for Nitter and Teapot, with local subscriptions, grouped feeds, and no Twitter/X account required.
 - [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) - APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.
 - [AntarcDev/Kura](https://github.com/AntarcDev/Kura) - 蔵 Kura: A modern, native Android client for Kemono
@@ -2898,6 +2907,7 @@
 
 ## kotlin 
 
+- [muhammadaasim/bootstick](https://github.com/muhammadaasim/bootstick) - Turn your rooted Android phone into a bootable USB drive: boot any PC from an ISO, no USB stick. Open-source DriveDroid alternative for KernelSU, Magisk and APatch.
 - [keymapperorg/KeyMapper](https://github.com/keymapperorg/KeyMapper) - An Android app to remap the buttons on your devices
 - [Yigder/Prism](https://github.com/Yigder/Prism) - Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
 - [nessli420/aurora](https://github.com/nessli420/aurora) - A highly advanced and customizable native Android, Windows and Linux music player that supports playback from Navidrome, Jellyfin, Plex, Local Files, acts as a YouTube Music, SoundCloud, Apple Music a
@@ -2924,6 +2934,7 @@
 - [marlboro-advance/mpvEx](https://github.com/marlboro-advance/mpvEx) - A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt
 - [GeorgeClensy/Escape-Launcher](https://github.com/GeorgeClensy/Escape-Launcher) - A minimalist android launcher to help you quit your phone addiction
 - [CodeWorksCreativeHub/mLauncher](https://github.com/CodeWorksCreativeHub/mLauncher) - Minimal Launcher app for Android. Customized olauncher as I just started learning kotlin .
+- [bennybar/LuliReddit](https://github.com/bennybar/LuliReddit) - 
 - [kaleedtc/Nitterium](https://github.com/kaleedtc/Nitterium) - An Android app for Nitter and Teapot, with local subscriptions, grouped feeds, and no Twitter/X account required.
 - [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) - APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.
 - [DUpdateSystem/UpgradeAll](https://github.com/DUpdateSystem/UpgradeAll) - Check updates for Android apps, Magisk modules and more!
@@ -3030,6 +3041,8 @@
 
 ## linux 
 
+- [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
+- [muhammadaasim/bootstick](https://github.com/muhammadaasim/bootstick) - Turn your rooted Android phone into a bootable USB drive: boot any PC from an ISO, no USB stick. Open-source DriveDroid alternative for KernelSU, Magisk and APatch.
 - [z4ziggy/galaxybook6-camera](https://github.com/z4ziggy/galaxybook6-camera) - Linux webcam driver for the Samsung Galaxy Book6 (SmartSens SC200PC on Intel IPU7, Panther Lake)
 - [MehmetCanWT/sonata](https://github.com/MehmetCanWT/sonata) - Cross-platform music player for Android, Linux Desktop & Terminal — powered by Rust. Liquid Glass UI, animated covers, word-synced lyrics, Hi-Fi audio & offline downloads.
 - [ekimiateam/libertix](https://github.com/ekimiateam/libertix) - Libertix installs linux in few clicks on your Windows computer
@@ -3052,7 +3065,6 @@
 - [tclahr/uac](https://github.com/tclahr/uac) - UAC is a powerful and extensible incident response tool designed for forensic investigators, security analysts, and IT professionals. It automates the collection of artifacts from a wide range of Unix
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 - [t4t5/owly](https://github.com/t4t5/owly) - airdrop for non-apple devices
-- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.
 - [glzr-io/zebar](https://github.com/glzr-io/zebar) - Zebar is a tool for creating customizable and cross-platform taskbars, desktop widgets, and popups.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [toaruos/bim](https://github.com/toaruos/bim) - Extensible terminal text editor with syntax highlighting and plugin support.
@@ -3356,6 +3368,7 @@
 
 ## macos 
 
+- [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
 - [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
 - [vulnix0x4/a-better-antivirus](https://github.com/vulnix0x4/a-better-antivirus) - Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
@@ -3368,7 +3381,6 @@
 - [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) - Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own gam
 - [tclahr/uac](https://github.com/tclahr/uac) - UAC is a powerful and extensible incident response tool designed for forensic investigators, security analysts, and IT professionals. It automates the collection of artifacts from a wide range of Unix
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
-- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.
 - [glzr-io/zebar](https://github.com/glzr-io/zebar) - Zebar is a tool for creating customizable and cross-platform taskbars, desktop widgets, and popups.
 - [glzr-io/glazewm](https://github.com/glzr-io/glazewm) - GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.
 - [crmne/zapfast](https://github.com/crmne/zapfast) - ZapFast: a fast, native WhatsApp client in Rust and egui
@@ -3925,6 +3937,13 @@
 
 ## others 
 
+- [Cxbx-Reloaded/Cxbx-Reloaded](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded) - 
+- [ShaharZohar/nfc-zero](https://github.com/ShaharZohar/nfc-zero) - 
+- [neutron42-jp/github-mobile-maxxing](https://github.com/neutron42-jp/github-mobile-maxxing) - Material 3 Expressive GitHub client for Android & Linux Desktop built with Kotlin Multiplatform and Compose Multiplatform
+- [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) - DirtyWrap (CVE-2026-145930) on Android
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+- [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator) - A emulator that runs the samsung stock firmware of a phone without rom modifications.
+- [therealshulgin/mango](https://github.com/therealshulgin/mango) - Your all-in-one, Nintendo-inspired Recomp OS.
 - [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) - A free, open-source YouTube Music client for Android.
 - [CarregaErvilhas/OlhaOPosto](https://github.com/CarregaErvilhas/OlhaOPosto) - 
 - [shimoku74/arm64-opencore](https://github.com/shimoku74/arm64-opencore) - 
@@ -3950,8 +3969,6 @@
 - [vyksav/4PlayersCoop](https://github.com/vyksav/4PlayersCoop) - 2-4 Player Local Co-op Mod for GTA VI
 - [falsidge/bedROP](https://github.com/falsidge/bedROP) - Minecraft Bedrock switch entrypoint
 - [microchipgnu/portugalean](https://github.com/microchipgnu/portugalean) - Portuguese law in Lean 4: the Constitution and eight codes as structural data, cross-references checked by the Lean kernel
-- [BruxinCore/Skyward-spacewar](https://github.com/BruxinCore/Skyward-spacewar) - Skyward recovery for Nothing Phone (1) (spacewar)
-- [BruxinCore/android_device_nothing_Spacewar-pbrp](https://github.com/BruxinCore/android_device_nothing_Spacewar-pbrp) - PitchBlack Recovery Project device tree for Nothing Phone (1) (Spacewar)
 - [skuza-oss/vodka](https://github.com/skuza-oss/vodka) - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 - [akhil-dara/WAInsight](https://github.com/akhil-dara/WAInsight) - Forensic analysis of already-acquired WhatsApp Android databases - browse every chat exactly like the WhatsApp home screen, plus 30 forensic pages: media recovery, visual-hash search, contact + group 
 - [ufoptg/MuSicX](https://github.com/ufoptg/MuSicX) - YouTube Music client with Spotify integration & FLAC hi-res streaming for Android & Windows
@@ -4249,6 +4266,7 @@
 - [x86rc/vmp-lazy-unpack](https://github.com/x86rc/vmp-lazy-unpack) - Emulation-based unpacker and import resolver for Windows x86 (64-bit, 32-bit) VMProtect 3.x binaries.
 - [shilapi/xcertplay](https://github.com/shilapi/xcertplay) - Carplay on Android head unit using onboard mfi chip or via CH341.
 - [BeepIsla/cs2-egg-checker-server](https://github.com/BeepIsla/cs2-egg-checker-server) - Join and check your console for your pet information
+- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, Android, macOS and iOS – Rust + Slint
 - [ctrl-mietze/Veyra](https://github.com/ctrl-mietze/Veyra) - Veyra
 - [robbietilton/Compositor](https://github.com/robbietilton/Compositor) - The Photoshop alternative for Mac
 - [Vasik96/gtav-sourcecode-build-guide](https://github.com/Vasik96/gtav-sourcecode-build-guide) - Downloaded from Internet Archive (https://web.archive.org/web/20240520203629/https://github.com/P0L3NARUBA/gtav-sourcecode-build-guide)
@@ -4780,7 +4798,6 @@
 - [berberman/flakes](https://github.com/berberman/flakes) - Some packages I use on NixOS
 - [xXJSONDeruloXx/Decky-Framegen](https://github.com/xXJSONDeruloXx/Decky-Framegen) - Steam Deck Plugin to apply Optiscaler upscaling and frame gen mods in game mode
 - [trakt/trakt-android](https://github.com/trakt/trakt-android) - Open source official native Trakt client for Android / Android TV
-- [bennybar/LuliReddit](https://github.com/bennybar/LuliReddit) - 
 - [lenucksi/aur-malware-check](https://github.com/lenucksi/aur-malware-check) - Detection tools for the June 2026 atomic-lockfile AUR supply-chain attack. Consolidated from community Gists.
 - [DissectMalware/XLMMacroDeobfuscator](https://github.com/DissectMalware/XLMMacroDeobfuscator) - Extract and Deobfuscate XLM macros (a.k.a Excel 4.0 Macros)
 - [mandiant/flare-fakenet-ng](https://github.com/mandiant/flare-fakenet-ng) - FakeNet-NG - Next Generation Dynamic Network Analysis Tool
@@ -6133,7 +6150,6 @@
 - [RikkaApps/Sui](https://github.com/RikkaApps/Sui) - Modern super user interface implementation on Android.
 - [X1nto/AliucordPlugins](https://github.com/X1nto/AliucordPlugins) - A collection of plugins for Aliucord.
 - [Juby210/Aliucord-plugins](https://github.com/Juby210/Aliucord-plugins) - Plugins for Aliucord.
-- [menghuanshiguang/ZygiskNext-APatch](https://github.com/menghuanshiguang/ZygiskNext-APatch) - Standalone implementation of Zygisk For APatch
 - [CrackerCat/ZygiskNextForAPatch](https://github.com/CrackerCat/ZygiskNextForAPatch) - https://github.com/Yervant7/ZygiskNext
 - [aliyss/trakt-stremio-import](https://github.com/aliyss/trakt-stremio-import) - 
 - [Jenrykster/animeo](https://github.com/Jenrykster/animeo) - Stremio addon that integrates Anilist tracking
@@ -6470,6 +6486,7 @@
 
 ## pentesting 
 
+- [liamg/traitor](https://github.com/liamg/traitor) - :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock
 - [nicocha30/ligolo-ng](https://github.com/nicocha30/ligolo-ng) - An advanced, yet simple, tunneling/pivoting tool that uses a TUN interface.
 - [v4resk/red-book](https://github.com/v4resk/red-book) - The Red-book: The  Art of Offensive CyberSecurity
 - [NH-RED-TEAM/RustHound](https://github.com/NH-RED-TEAM/RustHound) - Active Directory data ingestor for BloodHound Legacy written in Rust. 🦀
@@ -6598,7 +6615,7 @@
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Wi
 - [pritkr/predirect](https://github.com/pritkr/predirect) - A manifest v3 web extension with minimal permissions to automatically redirect to privacy friendly frontends. ⭐️ Star to support our work!
 - [JakeSwiz/SwizGuard](https://github.com/JakeSwiz/SwizGuard) - A self-hosted "Stealth VPN" implementation, forked from xray-core and WireGuard. It makes your traffic look like normal TLS traffic but little does your ISP know there is an entire encrypted WireGuard
-- [PrivacySafe/sticktock](https://github.com/PrivacySafe/sticktock) - Share TikToks Safely. No Ads, No Spyware, No Phone App.
+- [PrivacySafe/legacy-sticktock](https://github.com/PrivacySafe/legacy-sticktock) - Share TikToks Safely. No Ads, No Spyware, No Phone App.
 - [duyfken/alternative-front-ends](https://github.com/duyfken/alternative-front-ends) - Privacy-respecting front-ends for popular platforms (e.g. YouTube, Reddit, Twitter, etc.)
 - [Extravi/araa-search](https://github.com/Extravi/araa-search) - A privacy-respecting, ad-free, self-hosted Google metasearch engine with strong security that offers full API support and utilizes Qwant for images, and DuckDuckGo for auto-complete.
 - [neon-mmd/websurfx](https://github.com/neon-mmd/websurfx) - :rocket: An open source alternative to searx which provides a modern-looking :sparkles:, lightning-fast :zap:, privacy respecting :disguised_face:, secure :lock: meta search engine
@@ -6971,6 +6988,7 @@
 
 ## redteam 
 
+- [liamg/traitor](https://github.com/liamg/traitor) - :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock
 - [nicocha30/ligolo-ng](https://github.com/nicocha30/ligolo-ng) - An advanced, yet simple, tunneling/pivoting tool that uses a TUN interface.
 - [NH-RED-TEAM/RustHound](https://github.com/NH-RED-TEAM/RustHound) - Active Directory data ingestor for BloodHound Legacy written in Rust. 🦀
 - [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
@@ -7069,6 +7087,8 @@
 
 ## rust 
 
+- [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
+- [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
 - [trzz1214/RenHDrum](https://github.com/trzz1214/RenHDrum) - Feel every note, click and texture of Switch HD Rumble on the controller you already own. A Rust engine for emulators and PC recomps: DualSense HD Haptics+, Switch Pro, Xbox. Drop-in C ABI.
 - [MehmetCanWT/sonata](https://github.com/MehmetCanWT/sonata) - Cross-platform music player for Android, Linux Desktop & Terminal — powered by Rust. Liquid Glass UI, animated covers, word-synced lyrics, Hi-Fi audio & offline downloads.
@@ -7098,7 +7118,6 @@
 - [g0h4n/RustHound-CE](https://github.com/g0h4n/RustHound-CE) - Active Directory data ingestor via LDAP(S) or ADWS protocol for BloodHound Community Edition written in Rust. 🦀
 - [NH-RED-TEAM/RustHound](https://github.com/NH-RED-TEAM/RustHound) - Active Directory data ingestor for BloodHound Legacy written in Rust. 🦀
 - [3Radiance/mitm-proxy-ja3-ja4](https://github.com/3Radiance/mitm-proxy-ja3-ja4) - Configurable Rust HTTP MITM proxy with TLS , HTTP/2 and TCP fingerprint spoofing.
-- [f-io/LIVI](https://github.com/f-io/LIVI) - CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.
 - [glzr-io/glazewm](https://github.com/glzr-io/glazewm) - GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.
 - [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) - A tiling window manager for Windows 🍉
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
@@ -7529,6 +7548,7 @@
 
 ## terminal 
 
+- [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
 - [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 - [tclahr/uac](https://github.com/tclahr/uac) - UAC is a powerful and extensible incident response tool designed for forensic investigators, security analysts, and IT professionals. It automates the collection of artifacts from a wide range of Unix
@@ -7953,6 +7973,7 @@
 
 ## windows 
 
+- [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
 - [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 · Antigravity 2.41.1 破甲系统（永久开源，非商业）：七层装甲 + 判官重锚 + 可回滚可升级。下载见 Releases
 - [nessli420/aurora](https://github.com/nessli420/aurora) - A highly advanced and customizable native Android, Windows and Linux music player that supports playback from Navidrome, Jellyfin, Plex, Local Files, acts as a YouTube Music, SoundCloud, Apple Music a
 - [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) - Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
