@@ -336,7 +336,7 @@
 ## agent-skills 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 ## agentic-ai 
@@ -433,7 +433,7 @@
 - [giuliastro/harness-remote](https://github.com/giuliastro/harness-remote) - Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.
 - [chriswritescode-dev/opencode-manager](https://github.com/chriswritescode-dev/opencode-manager) - A self-hosted command center for OpenCode. Sessions, git, terminal, and schedules in one web app, from your phone or desktop.
 - [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) - Model Context Protocol server for CyberChef — exposes GCHQ's "Cyber Swiss Army Knife" as AI-agent tools: 504 operations across encryption, encoding, compression and forensics, on MCP protocol revision
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) - FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making i
 - [mahseema/awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - A curated list of Artificial Intelligence Top Tools
 - [sigoden/aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.
@@ -840,6 +840,7 @@
 
 ## api 
 
+- [dado3212/letterboxd-scripts](https://github.com/dado3212/letterboxd-scripts) - A collection of scripts unofficially using the Letterboxd API
 - [jotonedev/ctftime_api](https://github.com/jotonedev/ctftime_api) - A simple Python wrapper for the CTFTime API.
 - [nmcassa/letterboxdpy](https://github.com/nmcassa/letterboxdpy) - A letterboxd webscraper
 - [Mag1cFall/AIStudio2API](https://github.com/Mag1cFall/AIStudio2API) - 将AI Studio Playground和Build反代成API | AI Studio to OpenAI, Anthropic & Gemini Compatible API
@@ -1294,7 +1295,7 @@
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep
 - [giuliastro/harness-remote](https://github.com/giuliastro/harness-remote) - Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) - A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
@@ -1303,7 +1304,7 @@
 
 ## claude-code-skills 
 
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 ## claude-skills 
 
@@ -1639,7 +1640,7 @@
 - [Amethyst-szs/smo-lunakit](https://github.com/Amethyst-szs/smo-lunakit) - A Mario Odyssey tool built off Dear ImGui for developers, level builders, glitch hunters, and everyone in-between
 - [giuliastro/harness-remote](https://github.com/giuliastro/harness-remote) - Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.
 - [chriswritescode-dev/opencode-manager](https://github.com/chriswritescode-dev/opencode-manager) - A self-hosted command center for OpenCode. Sessions, git, terminal, and schedules in one web app, from your phone or desktop.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [brunos3d/discord-enable-devtools](https://github.com/brunos3d/discord-enable-devtools) - 🚀 zx - Bring your Discord's devtools back to life (again)
@@ -2171,12 +2172,12 @@
 ## game-engine 
 
 - [slaterain/nv-rs](https://github.com/slaterain/nv-rs) - Fallout: New Vegas rebuilt in Rust from the original game's code.
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [ferrumc-rs/ferrumc](https://github.com/ferrumc-rs/ferrumc) - A reimplementation of the minecraft server in rust.
 
 ## gamedev 
 
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [rustcraft-dev/rustcraft](https://github.com/rustcraft-dev/rustcraft) - free and open-source voxel sandbox game in Rust and Bevy: survival, an underworld, space, mods in WebAssembly and an official multiplayer server
 - [valence-rs/valence](https://github.com/valence-rs/valence) - A Rust framework for building Minecraft servers.
 - [feather-rs/feather](https://github.com/feather-rs/feather) - A Minecraft server implementation in Rust
@@ -2603,6 +2604,7 @@
 
 ## homebrew 
 
+- [Lilpez/NexoVR](https://github.com/Lilpez/NexoVR) - PS VR2 games on your Meta Quest, from a jailbroken PS5. No PS VR2 needed. Beta.
 - [sonerx7/Nexvyn-OS-NX](https://github.com/sonerx7/Nexvyn-OS-NX) - Nexvyn OS - a desktop OS shell for Nintendo Switch homebrew (.nro): the App Market (Store/: apps, games, themes, fonts) and the SDK for app developers (SDK/: Lua, JavaScript, Python, Squirrel, C, Java
 - [shodowlo/chromium-nx](https://github.com/shodowlo/chromium-nx) - Chromium web browser as a Nintendo Switch / Switch 2 homebrew (Linux as a library inside Horizon OS)
 - [WerWolv/EdiZon](https://github.com/WerWolv/EdiZon) - 💡 A homebrew save management, editing tool and memory trainer for Horizon (Nintendo Switch)
@@ -3108,7 +3110,7 @@
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) - Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.
 - [mirkobrombin/raven](https://github.com/mirkobrombin/raven) - A Windows your apps recognize.
 - [hffgzktbcc-blip/ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) - Run 64-bit ARM Linux programs on your laptop - then check the answer. Three engines execute the same program, and the result is compared against a named outside reference - real ARM silicon first, QEM
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [sgan81/apfs-fuse](https://github.com/sgan81/apfs-fuse) - FUSE driver for APFS (Apple File System)
 - [tclahr/uac](https://github.com/tclahr/uac) - UAC is a powerful and extensible incident response tool designed for forensic investigators, security analysts, and IT professionals. It automates the collection of artifacts from a wide range of Unix
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
@@ -3569,7 +3571,7 @@
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) - Model Context Protocol server for CyberChef — exposes GCHQ's "Cyber Swiss Army Knife" as AI-agent tools: 504 operations across encryption, encoding, compression and forensics, on MCP protocol revision
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [budtmo/docker-android](https://github.com/budtmo/docker-android) - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
@@ -3610,7 +3612,7 @@
 
 ## minecraft 
 
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [stixez/SyncCrate](https://github.com/stixez/SyncCrate) - Sync your game mods, custom content, and saves with friends over LAN.
 - [valence-rs/valence](https://github.com/valence-rs/valence) - A Rust framework for building Minecraft servers.
 - [feather-rs/feather](https://github.com/feather-rs/feather) - A Minecraft server implementation in Rust
@@ -4001,6 +4003,13 @@
 
 ## others 
 
+- [klldtest/FNUpdater](https://github.com/klldtest/FNUpdater) - Fast, lightweight launcher and updater for Fortnite on Windows and Linux, built with Rust and Avalonia.
+- [mornyeapp/Mornye-Extension](https://github.com/mornyeapp/Mornye-Extension) - Extension Registry for Mornye Browse, submit, and download community-built extensions.
+- [kklemon/gpucc](https://github.com/kklemon/gpucc) - An experimental fully GPU-based C compiler
+- [TimilsinaBimal/Watchly](https://github.com/TimilsinaBimal/Watchly) - Stremio and Nuvio addon for movie and series recommendation
+- [lucperkins/systemd.nix](https://github.com/lucperkins/systemd.nix) - 
+- [meponderR/ViiSportsResort](https://github.com/meponderR/ViiSportsResort) - A sloppy vibecoded VR recomp mod for WiiSports Resort
+- [simonsickle/LSW](https://github.com/simonsickle/LSW) - 
 - [carsoreo/letterboxd-trakt-sync](https://github.com/carsoreo/letterboxd-trakt-sync) - Syncs your Letterboxd diary and ratings to Trakt automatically, and exports movies you watched in other apps as a Letterboxd import CSV. Pure Python, no dependencies.
 - [aurora-silicon/nixos-aurora](https://github.com/aurora-silicon/nixos-aurora) - Aurora NixOS: pinned Apple Silicon hardware stack, NixOS modules and installer images
 - [aurora-silicon/linux](https://github.com/aurora-silicon/linux) - Apple Silicon M targeted Linux kernel source tree
@@ -4019,7 +4028,7 @@
 - [dubrovskiy-yevhen-stakelogic/gta4-quest](https://github.com/dubrovskiy-yevhen-stakelogic/gta4-quest) - GTA4 VR mod for Quest 3/Quest 3s Standalone
 - [tiann/iauth](https://github.com/tiann/iauth) - Standalone rootless Sileo package for Apple Account, iCloud & App Store compatibility on iDroid
 - [Goochbeater/Spiritual-Spell-Red-Teaming](https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming) - A repo for jailbreaking various LLMs, mainly Claude
-- [proofofbots/cloudflare-challenge-solver](https://github.com/proofofbots/cloudflare-challenge-solver) - Solves Cloudflare's Managed Challenge and Turnstile without a browser.
+- [proofofbots/cloudflare-challenge-solver](https://github.com/proofofbots/cloudflare-challenge-solver) - Solves Cloudflare's Managed Challenge and Turnstile without a browser. (updating)
 - [1knth/quickzsh](https://github.com/1knth/quickzsh) - Rebuild your Mac's desktop using React style components. Make it Windows 11, Hyprland, or something nobody's seen before. (No, it isn't a Browser/WebView)
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) - LIST OF ALL MY JAILBREAKS
 - [mariokristmas/mk8dx-rop](https://github.com/mariokristmas/mk8dx-rop) - 
@@ -4089,7 +4098,7 @@
 - [mayl0o/drift-for-spotify](https://github.com/mayl0o/drift-for-spotify) - Endless personal radio for Spotify that learns from your likes and skips and almost never repeats. Spicetify extension.
 - [xyz-sundram/hackios-xnu-kernel](https://github.com/xyz-sundram/hackios-xnu-kernel) - 
 - [thesofproject/linux](https://github.com/thesofproject/linux) - Linux kernel source tree
-- [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android) - iOS in an Android app, Thats it :)
+- [alpersamur3/asoft-ios-android](https://github.com/alpersamur3/asoft-ios-android) - Run iOS 27, macOS and watchOS on an Android phone, on its own chip. No PC, no root.
 - [obeliskbots/spotishit](https://github.com/obeliskbots/spotishit) - Spotishit: An open music player framework for Android phones and Android TV
 - [kyy1-cyy/Squire-VR](https://github.com/kyy1-cyy/Squire-VR) - Squire VR installer.
 - [FrizzleM/QuestLoad](https://github.com/FrizzleM/QuestLoad) - A web based meta quest sideloader
@@ -4765,7 +4774,7 @@
 - [NaGaa95/lswtcs_nx](https://github.com/NaGaa95/lswtcs_nx) - Port of Lego Star Wars: The Complete Saga for Switch.
 - [NaGaa95/gtasa_nx](https://github.com/NaGaa95/gtasa_nx) - Port of GTA San Andreas for Switch.
 - [NaGaa95/hl2_nx](https://github.com/NaGaa95/hl2_nx) - Port of Half Life 2 for Switch.
-- [burnSYMBOL/PanGalacticMonkey](https://github.com/burnSYMBOL/PanGalacticMonkey) - PanGalactic Monkey is a full-featured, remote-control-friendly web browser that supports Userscripts and Firefox extensions designed from the ground up for Amazon Fire TV and Android TV devices.
+- [burnSYMBOL/PanGalacticMonkey](https://github.com/burnSYMBOL/PanGalacticMonkey) - World's smallest modern Android TV web browser* (Slim, 113 KB) and first TV browser with Chrome extensions* (Hefty). Chunky runs Firefox add-ons. Free, open source, made for the Fire TV, Firestick, Go
 - [Klevico/Monet-Launcher](https://github.com/Klevico/Monet-Launcher) - An Android TV launcher with dynamic colors. APK downloads for sideloading on devices the Play Store marks as unsupported.
 - [haaihond/Nuvio-Wiki](https://github.com/haaihond/Nuvio-Wiki) - The unofficial, community-maintained wiki and documentation hub for Nuvio. Explore setup guides, features, and troubleshooting for Android, iOS. and Desktop Live at https://nuvio.wiki/
 - [NaGaa95/gdash_nx](https://github.com/NaGaa95/gdash_nx) - Port of Geometry Dash for Switch.
@@ -5161,7 +5170,7 @@
 - [dslatt/nso-icon-tool](https://github.com/dslatt/nso-icon-tool) - A switch homebrew which allows you to create user icons like NSO
 - [Team-Neptune/CommonProblemResolver](https://github.com/Team-Neptune/CommonProblemResolver) - 
 - [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) - Play local wireless supported games online
-- [ppkantorski/nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) - Host process for loading Switch overlay OVLs (NROs), optimized with dynamic heap size support
+- [ppkantorski/nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) - Host process for loading Switch 1 & 2 overlays, optimized with dynamic heap size support
 - [kenesu-h/sys-hidplus-client-rs](https://github.com/kenesu-h/sys-hidplus-client-rs) - A client written in Rust for the Nintendo Switch sysmodule "sys-hidplus"
 - [gtiersma/Simple_Mod_Alchemist](https://github.com/gtiersma/Simple_Mod_Alchemist) - Simple Mod Alchemist; a mod-management homebrew app for the Nintendo Switch
 - [SegFault42/BackupNX](https://github.com/SegFault42/BackupNX) - Nintendo switch Homebrew to backup files in cloud
@@ -5618,7 +5627,6 @@
 - [piomrox/Roxfi](https://github.com/piomrox/Roxfi) - One shot pin
 - [hello2himel/linux-audio-fix](https://github.com/hello2himel/linux-audio-fix) - Fix audio issue in Linux based operating systems. Realtek Audio Fix.
 - [gambino97/IntelXDataExtractor](https://github.com/gambino97/IntelXDataExtractor) - Intelligence X Data Extractor - a Python tool that extracts and filters leaked credentials from Intelligence X .zip archives. It processes emails, passwords, phone numbers, and metadata. Works on Wind
-- [GeekMada/BEEZGEEK](https://github.com/GeekMada/BEEZGEEK) - 
 - [Euphratee/database](https://github.com/Euphratee/database) - 
 - [sherlocksecurity/PyIntelX](https://github.com/sherlocksecurity/PyIntelX) - I'm designed to search and extract data from the [IntelligenceX]  IntelX API using specific keywords
 - [zeropwn/intelx.py](https://github.com/zeropwn/intelx.py) - Python API Wrapper and command-line utility for intelx.io
@@ -7221,7 +7229,7 @@
 - [Tatone26/Numworks-games](https://github.com/Tatone26/Numworks-games) - A few games working on official Numworks software.
 - [slaterain/nv-rs](https://github.com/slaterain/nv-rs) - Fallout: New Vegas rebuilt in Rust from the original game's code.
 - [hffgzktbcc-blip/ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) - Run 64-bit ARM Linux programs on your laptop - then check the answer. Three engines execute the same program, and the result is compared against a named outside reference - real ARM silicon first, QEM
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [stixez/SyncCrate](https://github.com/stixez/SyncCrate) - Sync your game mods, custom content, and saves with friends over LAN.
 - [rustcraft-dev/rustcraft](https://github.com/rustcraft-dev/rustcraft) - free and open-source voxel sandbox game in Rust and Bevy: survival, an underworld, space, mods in WebAssembly and an official multiplayer server
 - [valence-rs/valence](https://github.com/valence-rs/valence) - A Rust framework for building Minecraft servers.
@@ -7815,7 +7823,7 @@
 - [CaviraOSS/PageLM](https://github.com/CaviraOSS/PageLM) - PageLM is a community driven version of NotebookLM & a education platform that transforms study materials into interactive resources like quizzes, flashcards, notes, and podcasts.
 - [stixez/SyncCrate](https://github.com/stixez/SyncCrate) - Sync your game mods, custom content, and saves with friends over LAN.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [bea4dev/ShojiWM](https://github.com/bea4dev/ShojiWM) - The most customizable Wayland compositor with TypeScript(tsx).
+- [bea4dev/ShojiWM](https://github.com/bea4dev/ShojiWM) - A Wayland compositor and high-level compositor library, scripted in TypeScript or Rust (and more).
 - [nunziopostdoctoral988/ats-resume-checker](https://github.com/nunziopostdoctoral988/ats-resume-checker) - Analyze resumes against ATS requirements using a local, transparent tool that runs entirely in your browser.
 - [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍
 - [astashov/liftosaur](https://github.com/astashov/liftosaur) - Weightlifting tracker app for coders
