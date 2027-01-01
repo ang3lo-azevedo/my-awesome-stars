@@ -291,6 +291,7 @@
 - [vagrant](#vagrant)
 - [vibe-coding](#vibe-coding)
 - [video](#video)
+- [video-generation](#video-generation)
 - [vim](#vim)
 - [virtual-reality](#virtual-reality)
 - [visual-studio-code](#visual-studio-code)
@@ -336,7 +337,7 @@
 ## agent-skills 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 ## agentic-ai 
@@ -420,6 +421,7 @@
 
 ## ai-agents 
 
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
 - [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Game-Anything: Play Games. Learn Anything
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
@@ -433,7 +435,7 @@
 - [giuliastro/harness-remote](https://github.com/giuliastro/harness-remote) - Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.
 - [chriswritescode-dev/opencode-manager](https://github.com/chriswritescode-dev/opencode-manager) - A self-hosted command center for OpenCode. Sessions, git, terminal, and schedules in one web app, from your phone or desktop.
 - [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) - Model Context Protocol server for CyberChef — exposes GCHQ's "Cyber Swiss Army Knife" as AI-agent tools: 504 operations across encryption, encoding, compression and forensics, on MCP protocol revision
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) - FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making i
 - [mahseema/awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - A curated list of Artificial Intelligence Top Tools
 - [sigoden/aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.
@@ -454,6 +456,7 @@
 
 ## android 
 
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
 - [fahadalijaved/XGram](https://github.com/fahadalijaved/XGram) - Unofficial Telegram client for Android, built on Telegram X. Free, no ads.
 - [quanliew28/baremetal.llm](https://github.com/quanliew28/baremetal.llm) - We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your
 - [frankheat/gingersnap](https://github.com/frankheat/gingersnap) - Android HTTP(S) intercepting proxy, fully on-device
@@ -1270,6 +1273,7 @@
 
 ## claude 
 
+- [YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii) - Security-first, self-hosted MCP server and CLI for Firefly III — 152 operations behind 5 scoped MCP tools or the firefly-cli command, with stdio and authenticated HTTP.
 - [antigravity-hub/Antigravity-Shield](https://github.com/antigravity-hub/Antigravity-Shield) - 🛡️ Hardened, anti-ban AI account manager & proxy gateway for Antigravity & Gemini. Eliminates 403 Forbidden issues, prevents sandbox detection, and supports Claude Code & Cursor.
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Serie
 - [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) - Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
@@ -1295,7 +1299,7 @@
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep
 - [giuliastro/harness-remote](https://github.com/giuliastro/harness-remote) - Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) - A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
@@ -1304,7 +1308,7 @@
 
 ## claude-code-skills 
 
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 ## claude-skills 
 
@@ -1312,6 +1316,8 @@
 
 ## cli 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
+- [YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii) - Security-first, self-hosted MCP server and CLI for Firefly III — 152 operations behind 5 scoped MCP tools or the firefly-cli command, with stdio and authenticated HTTP.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.
 - [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
@@ -1333,7 +1339,7 @@
 - [sharkdp/bat](https://github.com/sharkdp/bat) - A cat(1) clone with wings.
 - [mhyrzt/xrat](https://github.com/mhyrzt/xrat) - Rust CLI/TUI proxy manager for Xray-core, V2Ray-core, and sing-box: import subscriptions,   test latency, rotate proxies, scan edge IPs, and run managed local proxy sessions.
 - [MohsenBg/bgscan](https://github.com/MohsenBg/bgscan) - bgscan is multi‑protocol scanner with a modular chained engine and interactive BubbleTea terminal UI.
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. 🧡
 - [lem6ns/ddgmail](https://github.com/lem6ns/ddgmail) - An unofficial CLI for DuckDuckGo Email Protection.
 - [AstraeLabs/VibraVid](https://github.com/AstraeLabs/VibraVid) - Downloader for Movie, Series, Anime, Album, Song + DASH/HLS/ISM/MP4.
@@ -1429,6 +1435,7 @@
 
 ## compiler 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn.
 - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software.
 - [ziglang/zig](https://github.com/ziglang/zig) - Moved to Codeberg
@@ -1469,6 +1476,7 @@
 - [OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2) - Fast inference engine for Transformer models
 - [NotRequiem/VMAware](https://github.com/NotRequiem/VMAware) - State-of-the-art virtual machine detection
 - [FlavioFS/ParsecSoda](https://github.com/FlavioFS/ParsecSoda) - Parsec Soda is a custom open-source game streaming app that integrates with Parsec API and is focused in Host experience.
+- [vaibhavpandeyvpz/apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) - APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps.
 - [praydog/UEVR](https://github.com/praydog/UEVR) - Universal Unreal Engine VR Mod (4.8 - 5.4)
 - [uowuo/abaddon](https://github.com/uowuo/abaddon) - An alternative Discord client with voice support made with C++ and GTK 3
 - [FEX-Emu/FEX](https://github.com/FEX-Emu/FEX) - A fast usermode x86 and x86-64 emulator for Arm64 Linux
@@ -1542,7 +1550,7 @@
 - [Yamato-Security/hayabusa](https://github.com/Yamato-Security/hayabusa) - Hayabusa (隼) is a sigma-based threat hunting and fast forensics timeline generator for Windows event logs.
 - [otter-sec/rctf](https://github.com/otter-sec/rctf) - rCTF is a platform for hosting cybersecurity capture-the-flag competitions.
 - [decalage2/awesome-security-hardening](https://github.com/decalage2/awesome-security-hardening) - A collection of awesome security hardening guides, tools and other resources
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) - Model Context Protocol server for CyberChef — exposes GCHQ's "Cyber Swiss Army Knife" as AI-agent tools: 504 operations across encryption, encoding, compression and forensics, on MCP protocol revision
 - [SuperAB123/Free-Official-Youtube-Content](https://github.com/SuperAB123/Free-Official-Youtube-Content) - Awesome list of Official YouTube Channels offering Free Official Content like Movies, Anime, Cartoons, Documentaries, TV Shows, Sports, VFX Breakdown
 - [MISP/MISP](https://github.com/MISP/MISP) - MISP (core software) - Open Source Threat Intelligence and Sharing Platform
@@ -1640,7 +1648,7 @@
 - [Amethyst-szs/smo-lunakit](https://github.com/Amethyst-szs/smo-lunakit) - A Mario Odyssey tool built off Dear ImGui for developers, level builders, glitch hunters, and everyone in-between
 - [giuliastro/harness-remote](https://github.com/giuliastro/harness-remote) - Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many others. Run, resume and hand off coding sessions across your machines.
 - [chriswritescode-dev/opencode-manager](https://github.com/chriswritescode-dev/opencode-manager) - A self-hosted command center for OpenCode. Sessions, git, terminal, and schedules in one web app, from your phone or desktop.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [brunos3d/discord-enable-devtools](https://github.com/brunos3d/discord-enable-devtools) - 🚀 zx - Bring your Discord's devtools back to life (again)
@@ -1659,6 +1667,7 @@
 
 ## devops 
 
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
 - [NixOS/nixops](https://github.com/NixOS/nixops) - NixOps is a tool for deploying to NixOS machines in a network or cloud.
 - [ifd3f/infra](https://github.com/ifd3f/infra) - Personal cloud, dotfiles, and configurations omnirepo
 - [containrrr/watchtower](https://github.com/containrrr/watchtower) - A process for automating Docker container base image updates.
@@ -1929,7 +1938,7 @@
 
 ## electron 
 
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Releases
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [lokal-music/desktop](https://github.com/lokal-music/desktop) - Local-first music player built w/ Electron and React. Designed for people with large local music libraries who'd like a modern listening experience w/o the burdens of streaming subscriptions.
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
 - [liriliri/rem](https://github.com/liriliri/rem) - Rclone desktop app
@@ -2622,7 +2631,7 @@
 - [XorTroll/Plutonium](https://github.com/XorTroll/Plutonium) - Easy-to-use, SDL2-based UI framework for Nintendo Switch homebrew
 - [Ultra-NX/UltraNX](https://github.com/Ultra-NX/UltraNX) - Nintendo Switch CFW pack focused on overclocking, undervolting, and enhanced gaming experience
 - [HamletDuFromage/aio-switch-updater](https://github.com/HamletDuFromage/aio-switch-updater) - Update your CFW, cheat codes, firmwares and more directly from your Nintendo Switch!
-- [NaGaa95/sphaira](https://github.com/NaGaa95/sphaira) - A homebrew menu for the Nintendo Switch
+- [NaGaa95/sphaira](https://github.com/NaGaa95/sphaira) - A homebrew menu for the Nintendo Switch 1 & 2.
 - [fortheusers/hb-appstore](https://github.com/fortheusers/hb-appstore) - Homebrew App Store - GUI for downloading/managing homebrew apps
 - [a1ex4/ownfoil](https://github.com/a1ex4/ownfoil) - Nintendo Switch library manager, with automated management tasks, serving your library to multiple supported clients on your Switch, with shop customization and multi user authentication.
 - [XorTroll/Goldleaf](https://github.com/XorTroll/Goldleaf) - 🍂 Multipurpose homebrew tool for Nintendo Switch
@@ -2677,7 +2686,7 @@
 ## information-gathering 
 
 - [ptgm/MEIC-areas](https://github.com/ptgm/MEIC-areas) - IST - ULisboa MEIC specialization areas + enrolment limits
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [evyatarmeged/Raccoon](https://github.com/evyatarmeged/Raccoon) - A high performance offensive security tool for reconnaissance and vulnerability scanning
 - [Alfredredbird/tookie-osint](https://github.com/Alfredredbird/tookie-osint) - Tookie is a advanced OSINT information gathering tool that finds social media accounts based on inputs.
 - [laramies/theHarvester](https://github.com/laramies/theHarvester) - E-mails, subdomains and names Harvester - OSINT
@@ -2716,9 +2725,10 @@
 
 ## ios 
 
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
 - [mxhm11cr/LinuxRunner](https://github.com/mxhm11cr/LinuxRunner) - Run ARM64 Linux userspace and desktop applications on iPhone and iPad.
 - [pugyy/dxkjailbreak-iOS](https://github.com/pugyy/dxkjailbreak-iOS) - dxkjailbreak 的 dsh-go（iOS）专版 · 专职破甲：面向 dsh-go（iOS 15+）/ DSH 0.3.0-rc.2 的破甲插件——破甲提示词注入 DSH 系统提示词，附回退与删除对话。A dxkjailbreak armor plugin built for dsh-go (iOS): armor injection, rewind, delete conversatio
-- [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official
+- [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer. Public repo archived at v2.3.5; v3.0+ official builds & updates via Afdian (afdian.com/a/mengangs) & @ipadn_bot (works with or without Telegram); announcement
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) - Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
 - [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
@@ -2786,7 +2796,6 @@
 - [weavechain/threshold-sig](https://github.com/weavechain/threshold-sig) - Java Implementation of Threshold Signatures using Ed25519
 - [diffplug/spotless](https://github.com/diffplug/spotless) - Keep your code spotless
 - [i2p/i2p.i2p](https://github.com/i2p/i2p.i2p) - I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely communicate. All data is wrapped with several layers of encryption, and the network is b
-- [vaibhavpandeyvpz/apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) - APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps.
 - [Ketbome/hytalepanel](https://github.com/Ketbome/hytalepanel) - Docker image for Hytale dedicated server with web panel. Easy setup, auto-download, real-time console.
 - [tekgator/docker-mcmyadmin](https://github.com/tekgator/docker-mcmyadmin) - McMyAdmin control pannel for running a Java Minecraft server in all possible variants
 - [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) - Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup
@@ -2886,6 +2895,7 @@
 - [bennybar/LuliReddit](https://github.com/bennybar/LuliReddit) - 
 - [kaleedtc/Nitterium](https://github.com/kaleedtc/Nitterium) - An Android app for Nitter and Teapot, with local subscriptions, grouped feeds, and no Twitter/X account required.
 - [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) - APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.
+- [ProdigyV21/ARVIO](https://github.com/ProdigyV21/ARVIO) - Open-source media hub for Android TV, Samsung TV, phones, tablets and the web. Brings Plex, Jellyfin, Emby, live TV, music and add-ons together in one app.
 - [AntarcDev/Kura](https://github.com/AntarcDev/Kura) - 蔵 Kura: A modern, native Android client for Kemono
 - [rawnaldclark/Stash](https://github.com/rawnaldclark/Stash) - Your music is infinite with Stash. Connect your service & experience the joy of music. Free and open source forever.
 - [vishal2376/snaptick](https://github.com/vishal2376/snaptick) - Snaptick is an MVVM Jetpack Compose app, offering ad-free task management with a built-in pomodoro timer to help you organize your daily plans
@@ -2974,6 +2984,7 @@
 - [kaleedtc/Nitterium](https://github.com/kaleedtc/Nitterium) - An Android app for Nitter and Teapot, with local subscriptions, grouped feeds, and no Twitter/X account required.
 - [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) - APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.
 - [DUpdateSystem/UpgradeAll](https://github.com/DUpdateSystem/UpgradeAll) - Check updates for Android apps, Magisk modules and more!
+- [ProdigyV21/ARVIO](https://github.com/ProdigyV21/ARVIO) - Open-source media hub for Android TV, Samsung TV, phones, tablets and the web. Brings Plex, Jellyfin, Emby, live TV, music and add-ons together in one app.
 - [AntarcDev/Kura](https://github.com/AntarcDev/Kura) - 蔵 Kura: A modern, native Android client for Kemono
 - [rawnaldclark/Stash](https://github.com/rawnaldclark/Stash) - Your music is infinite with Stash. Connect your service & experience the joy of music. Free and open source forever.
 - [premnirmal/StockTicker](https://github.com/premnirmal/StockTicker) - A resizable widget that shows your financial portfolio on your iOS or Android home screen
@@ -3079,7 +3090,9 @@
 
 ## linux 
 
-- [Nico-LaFoucate/Neutron](https://github.com/Nico-LaFoucate/Neutron) - Run Adobe Creative Cloud apps on Linux: Photoshop, Premiere Pro, After Effects, Illustrator, Lightroom Classic and more. Free and open source, built on a patched Wine.
+- [stwbzy/SnailXR](https://github.com/stwbzy/SnailXR) - Wireless PC VR streaming from Linux to Meta Quest — standalone OpenVR runtime (no SteamVR), zero-copy Vulkan DMA-BUF, VA-API/NVENC, SSW, and FBT
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
+- [Nico-LaFoucate/Neutron](https://github.com/Nico-LaFoucate/Neutron) - Run Adobe and other creative apps on Linux: Photoshop, Premiere Pro, After Effects, Illustrator, Lightroom Classic, Pro Tools, FL Studio, Media Composer and more. Free and open source, built on a patc
 - [orqz/oncord](https://github.com/orqz/oncord) - A client mod for Discord Phoenix, the new Discord app
 - [ang3lo-azevedo/dotfiles](https://github.com/ang3lo-azevedo/dotfiles) - My personal dotfiles
 - [Vnnc1/MK8-online](https://github.com/Vnnc1/MK8-online) - Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no 
@@ -3097,7 +3110,7 @@
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
 - [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
 - [vulnix0x4/a-better-antivirus](https://github.com/vulnix0x4/a-better-antivirus) - Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.
-- [orhun/ratspace](https://github.com/orhun/ratspace) - Your terminals and apps, together in one space 🐀🌌
+- [orhun/ratspace](https://github.com/orhun/ratspace) - A programmable desktop accessible from anywhere 🐀🌌
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [dazacode/vilauncher](https://github.com/dazacode/vilauncher) - GTA VI multiplayer and mod launcher: one server browser for VI-MP, FasterMP, AmericasM and more, Join with your build, host your own server, and GTA 6 mods through the Keystone mod loader, per build a
 - [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
@@ -3320,6 +3333,7 @@
 
 ## llm 
 
+- [YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii) - Security-first, self-hosted MCP server and CLI for Firefly III — 152 operations behind 5 scoped MCP tools or the firefly-cli command, with stdio and authenticated HTTP.
 - [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) - A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
 - [quanliew28/baremetal.llm](https://github.com/quanliew28/baremetal.llm) - We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your
 - [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
@@ -3562,6 +3576,7 @@
 
 ## mcp 
 
+- [YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii) - Security-first, self-hosted MCP server and CLI for Firefly III — 152 operations behind 5 scoped MCP tools or the firefly-cli command, with stdio and authenticated HTTP.
 - [escape9th/x-post-reader](https://github.com/escape9th/x-post-reader) - Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
@@ -3571,7 +3586,7 @@
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [doublegate/CyberChef-MCP](https://github.com/doublegate/CyberChef-MCP) - Model Context Protocol server for CyberChef — exposes GCHQ's "Cyber Swiss Army Knife" as AI-agent tools: 504 operations across encryption, encoding, compression and forensics, on MCP protocol revision
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [budtmo/docker-android](https://github.com/budtmo/docker-android) - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
@@ -3582,6 +3597,7 @@
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
 - [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) - A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites)
 - [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) - MCP server for reverse engineering tasks in Ghidra 👩‍💻
+- [vaibhavpandeyvpz/apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) - APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps.
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) - Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API.
@@ -3853,13 +3869,13 @@
 - [EchoMusicApp/Desktop](https://github.com/EchoMusicApp/Desktop) - Official native desktop client for Echo Music (macOS, Windows, Linux).
 - [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) - A free, open-source YouTube Music client for Android.
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Releases
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [Yigder/Prism](https://github.com/Yigder/Prism) - Prism Music, a free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [ZlibraryKO/zlibrary.koplugin](https://github.com/ZlibraryKO/zlibrary.koplugin) - Home of the KOReader Zlibrary plugin
 - [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) - A modern Android video player powered by libmpv, built with Jetpack Compose.
 - [harkhowalia-1/MacSubsystemForAndroid](https://github.com/harkhowalia-1/MacSubsystemForAndroid) - Run Android apps on your Mac like Mac apps: each in its own window with its own Dock icon, on Apple silicon. Notifications, game controllers, privacy controls. Free & open source (LineageOS + QEMU + s
-- [kalink0/crush-forensics](https://github.com/kalink0/crush-forensics) - Open-source desktop workbench for digital forensic analysis. Inspect ZIP/TAR/7z/UFDR archives, raw disk images/EWF, and iTunes/Android backups. Parse and view ABX, SQLite, SEGB, (B)PLIST, REALM, Proto
+- [kalink0/crush-forensics](https://github.com/kalink0/crush-forensics) - Open-source desktop workbench for digital forensic analysis. Browse ZIP/TAR/7z archives, UFDR/UFD extractions, iTunes/Android backups, L01/AD1 and raw/E01 disk images in place. View SQLite (WAL, SQLCi
 - [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) - SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
 - [Flow-Tube/Flow](https://github.com/Flow-Tube/Flow) - A modern, feature-rich YouTube and YouTube  Music client with local recommendation for Android built with Jetpack Compose
 - [Musaddiq-Sultan/NixDroid](https://github.com/Musaddiq-Sultan/NixDroid) - NixDroid is an x86_64 AOSP emulator for Linux uses virtualization technology via QEMU, allowing it to run directly on hardware with native performance and skip software emulation overhead completely.
@@ -3869,7 +3885,7 @@
 - [celzero/rethink-app](https://github.com/celzero/rethink-app) - DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.
 - [rama-io/mako](https://github.com/rama-io/mako) - Minimal, privacy-first Android launcher designed for focus, speed, and simplicity.
 - [janhq/jan](https://github.com/janhq/jan) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [ZzEdovec/onlinefix-linux](https://github.com/ZzEdovec/onlinefix-linux) - OFLL - Steam/Epic online-fix launcher for Linux. Download, install and play games with online fixes in two clicks
 - [LibreFitOrg/LibreFit](https://github.com/LibreFitOrg/LibreFit) - The free and private workout tracker
 - [Lanshuns/Qwacky](https://github.com/Lanshuns/Qwacky) - A home for your DuckDuckGo @duck.com addresses. Generate, organise and send from them in Chrome and Firefox. Open source, no tracking.
@@ -3967,7 +3983,7 @@
 - [Faizan-Khanx/TelegramOSINT](https://github.com/Faizan-Khanx/TelegramOSINT) - A curated collection of tools, bots, and resources for Open Source Intelligence (OSINT) investigations on Telegram. Includes chat analysis methods, browser extensions, search engines, and secure pract
 - [Ekultek/WhatBreach](https://github.com/Ekultek/WhatBreach) - OSINT tool to find breached emails, databases, pastes, and relevant information
 - [0x0be/yesitsme](https://github.com/0x0be/yesitsme) - Simple OSINT script to find Instagram profiles by name and e-mail/phone
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. 🧡
 - [edoardottt/awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) - A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more
 - [misiektoja/instagram_monitor](https://github.com/misiektoja/instagram_monitor) - Track Instagram users' activities, followers, profile changes and capture content with beautiful dashboards and instant notifications
@@ -4003,6 +4019,15 @@
 
 ## others 
 
+- [taisuii/sentry](https://github.com/taisuii/sentry) - frida检测 和环境检测
+- [ang3lo-azevedo/anime-edits-addon](https://github.com/ang3lo-azevedo/anime-edits-addon) - Stremio and AIOStreams addon for anime without filler: fan edits and watch guides of Naruto, Bleach, Dragon Ball, Berserk and more
+- [auxves/aiostreams-trakt-addon](https://github.com/auxves/aiostreams-trakt-addon) - An AIOStreams addon for Trakt sync that supports the `watch_state` resource.
+- [vancevoj/antimatter](https://github.com/vancevoj/antimatter) - Antimatter, a performance mod for Minecraft. Downloads are on antimatter.rip
+- [ang3lo-azevedo/fun-pace-addon](https://github.com/ang3lo-azevedo/fun-pace-addon) - Fun Pace (One Piece filler arcs, cut to match One Pace) as a Stremio and AIOStreams addon
+- [haidangvu3/bleach-paced-stremio](https://github.com/haidangvu3/bleach-paced-stremio) - Keyless static Stremio addon for Concentrated and Hollowed Bleach, with daily updates
+- [cybr23/Naruto-Kai-Stremio-Addon](https://github.com/cybr23/Naruto-Kai-Stremio-Addon) - stremio addon to stream the naruto kai batch torrent from nyaa
+- [Anonymous-Ekansh/Orphic](https://github.com/Anonymous-Ekansh/Orphic) - Orphic is a free, ad-free, open-source Android music app with a retro-pixel aesthetic, personalized recommendations, audio and video streaming, offline downloads, synced lyrics, shareable lyric cards 
+- [davidkalil10/n-launcher](https://github.com/davidkalil10/n-launcher) - Switch 1 & 2 Homebrew game launcher for Switch 2
 - [klldtest/FNUpdater](https://github.com/klldtest/FNUpdater) - Fast, lightweight launcher and updater for Fortnite on Windows and Linux, built with Rust and Avalonia.
 - [mornyeapp/Mornye-Extension](https://github.com/mornyeapp/Mornye-Extension) - Extension Registry for Mornye Browse, submit, and download community-built extensions.
 - [kklemon/gpucc](https://github.com/kklemon/gpucc) - An experimental fully GPU-based C compiler
@@ -4014,7 +4039,7 @@
 - [aurora-silicon/nixos-aurora](https://github.com/aurora-silicon/nixos-aurora) - Aurora NixOS: pinned Apple Silicon hardware stack, NixOS modules and installer images
 - [aurora-silicon/linux](https://github.com/aurora-silicon/linux) - Apple Silicon M targeted Linux kernel source tree
 - [konsti219/frame-shell](https://github.com/konsti219/frame-shell) - A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from WayVR and WiVRn.
-- [px86-dev/Encore-Lite](https://github.com/px86-dev/Encore-Lite) - Run newer apps on iOS 16 and 17
+- [px86-dev/Encore-Lite](https://github.com/px86-dev/Encore-Lite) - Run newer apps on older iOS versions!
 - [MartinHPZ/librarySync](https://github.com/MartinHPZ/librarySync) - Sync between Letterboxd, Trakt, Simkl and more
 - [nopan-studio/gen2-ui](https://github.com/nopan-studio/gen2-ui) - 
 - [krishnassh/darwin-maps](https://github.com/krishnassh/darwin-maps) - An unofficial client of Apple Maps for Android, works by scraping maps.apple.com using darwin-maps-server and uses maplibre to draw it on screen.
@@ -4028,7 +4053,7 @@
 - [dubrovskiy-yevhen-stakelogic/gta4-quest](https://github.com/dubrovskiy-yevhen-stakelogic/gta4-quest) - GTA4 VR mod for Quest 3/Quest 3s Standalone
 - [tiann/iauth](https://github.com/tiann/iauth) - Standalone rootless Sileo package for Apple Account, iCloud & App Store compatibility on iDroid
 - [Goochbeater/Spiritual-Spell-Red-Teaming](https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming) - A repo for jailbreaking various LLMs, mainly Claude
-- [proofofbots/cloudflare-challenge-solver](https://github.com/proofofbots/cloudflare-challenge-solver) - Solves Cloudflare's Managed Challenge and Turnstile without a browser. (updating)
+- [proofofbots/cloudflare-challenge-solver](https://github.com/proofofbots/cloudflare-challenge-solver) - (updated for 2027) Solves Cloudflare's Managed Challenge and Turnstile without a browser.
 - [1knth/quickzsh](https://github.com/1knth/quickzsh) - Rebuild your Mac's desktop using React style components. Make it Windows 11, Hyprland, or something nobody's seen before. (No, it isn't a Browser/WebView)
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) - LIST OF ALL MY JAILBREAKS
 - [mariokristmas/mk8dx-rop](https://github.com/mariokristmas/mk8dx-rop) - 
@@ -4122,7 +4147,7 @@
 - [leomuguchia/Torlanes](https://github.com/leomuguchia/Torlanes) - Free, self-hosted rotating proxy gateway built on Tor. One SOCKS5 endpoint, per-request rotation, sticky sessions, country targeting.
 - [4evry1/mk8dx-8p-ctgp](https://github.com/4evry1/mk8dx-8p-ctgp) - Build a Switch 1 overlay for eight-player split screen and CTGP Deluxe on Mario Kart 8 Deluxe 4.0.1.
 - [LorenzoMorelli/mk8dx-8p](https://github.com/LorenzoMorelli/mk8dx-8p) - 5–8 player local split-screen for Mario Kart 8 Deluxe 4.0.1 on Switch 1 (exlaunch module for Atmosphère and Eden)
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://g
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the offici
 - [xCuri0/ReBarUEFI](https://github.com/xCuri0/ReBarUEFI) - Resizable BAR for (almost) any UEFI system
 - [MVN123123123123123/chillets-laboratory](https://github.com/MVN123123123123123/chillets-laboratory) - Android lab for CVE exploit temp roots and KernelSU late-load, driven through Shizuku
 - [Vendicated/DiscordPhoenixPatcher](https://github.com/Vendicated/DiscordPhoenixPatcher) - Downloads and unlocks official Discord Phoenix builds on Desktop and Android
@@ -4193,7 +4218,6 @@
 - [forcequitOS/worse_query](https://github.com/forcequitOS/worse_query) - A sandbox escape for iOS 26 and 27, again
 - [Shakoquo/Lichii-sharkiix-version](https://github.com/Shakoquo/Lichii-sharkiix-version) - VERY EXPERIMENTAL - Lichii (sharkiix's version): mainly for AMD GPUs, optimised for Zelda Ocarina of Time (Switch 2). Fork of zortos293/Lichii.
 - [Shakoquo/Mako](https://github.com/Shakoquo/Mako) - A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake
-- [Spikol02/Nyamu](https://github.com/Spikol02/Nyamu) - Nyamu: a Switch 2 emulator made for The Legend of Zelda: Ocarina of Time on AMD Radeon GPUs. Fork of Eglantine, tuned for Ocarina only. Other games and GPUs are not supported.
 - [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) - 
 - [DeliciousMeatPop/VRCD](https://github.com/DeliciousMeatPop/VRCD) - A Multi-OS Sideloader for Android / Quest Devices
 - [nerdunit/androidsideloader](https://github.com/nerdunit/androidsideloader) - 
@@ -4253,12 +4277,12 @@
 - [joxeankoret/diaphora](https://github.com/joxeankoret/diaphora) - Diaphora, the most advanced Free and Open Source program diffing tool.
 - [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
 - [kalasyan/recompa](https://github.com/kalasyan/recompa) - 
-- [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 1/2 emulator
+- [zortos293/Lichii](https://github.com/zortos293/Lichii) - Nintendo Switch 1/2 emulator
 - [pgarba/SwitchIDAProLoader](https://github.com/pgarba/SwitchIDAProLoader) - Loader for IDA Pro to support the Nintendo Switch NRO binaries
 - [Wael3rd/Eglantine-MKW](https://github.com/Wael3rd/Eglantine-MKW) - Mario Kart World 1.8.0 on experimental Switch 2 emulation (Takoroka's eden-nx2): less shader stutter, no VRAM overflow, clean shutdown
 - [ivargrag/mk8-multi-instance](https://github.com/ivargrag/mk8-multi-instance) - 
 - [aks796/sonic_allstars_nx](https://github.com/aks796/sonic_allstars_nx) - Sonic & Sega All-Stars Racing for Nintendo Switch
-- [NaGaa95/dolphin-nx](https://github.com/NaGaa95/dolphin-nx) - Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.
+- [NaGaa95/dolphin-nx](https://github.com/NaGaa95/dolphin-nx) - Dolphin-nx is a GameCube / Wii emulator for Nintendo Switch 1 & 2.
 - [retronx-team/sys-clk](https://github.com/retronx-team/sys-clk) - Nintendo Switch homebrew overclocking/underclocking system module and frontend
 - [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) - VERY experimental Nintendo Switch 2 emulator port for PS5
 - [preservia/ports](https://github.com/preservia/ports) - An archive of homebrew game ports to the Nintendo Switch.
@@ -4298,7 +4322,7 @@
 - [KRR1751/NtObjExplorer](https://github.com/KRR1751/NtObjExplorer) - Custom Windows Driver that let you have an access to the NT Native Paths
 - [eurecom-s3/lemon](https://github.com/eurecom-s3/lemon) - eBPF Memory Dump Tool
 - [ECSC2026/jeopardy-challenges](https://github.com/ECSC2026/jeopardy-challenges) - 
-- [TheARCreactorGUY/Euthopiar](https://github.com/TheARCreactorGUY/Euthopiar) - 🎬 Euthopiar — a free, open-source Netflix-style Android app for movies, TV series & anime tracking. Built with Kotlin + Jetpack Compose, supports Nuvio plugins.
+- [TheARCreactorGUY/Euthopiar](https://github.com/TheARCreactorGUY/Euthopiar) - Euthopiar — an open-source Android app for discovering, organizing, and tracking movies, TV series, and anime. Built with Kotlin & Jetpack Compose.
 - [PHENGOX/Instaurix](https://github.com/PHENGOX/Instaurix) - Experimental C++20 emulator targeting the Nintendo Switch 2. ARM64 interpreter, ELF/NRO loading, and HLE system services are under development. No games are currently compatible.
 - [zeldaret/ss](https://github.com/zeldaret/ss) - Decompilation of The Legend of Zelda: Skyward Sword
 - [Carter54git/Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List) - Greates Games Decompilations List
@@ -4347,7 +4371,7 @@
 - [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) - Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) - Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
 - [mircea32000/Zelda-on-PC](https://github.com/mircea32000/Zelda-on-PC) - 
-- [oosexgang/hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) - Apple's open-source XNU kernel on Android phones: its own loader and drivers, Metal on the Adreno.
+- [oosexgang/hxnu-mainline-kernel](https://github.com/oosexgang/hxnu-mainline-kernel) - 
 - [oosexgang/xnu-hackios-userland](https://github.com/oosexgang/xnu-hackios-userland) - 
 - [joranv1/ios-sailfish](https://github.com/joranv1/ios-sailfish) - iOS 16 userland + XNU on Google Pixel 1 (sailfish, Snapdragon 821)
 - [cinnabar-mc/cinnabar](https://github.com/cinnabar-mc/cinnabar) - Minecraft: Bedrock Edition, rebuilt from scratch in Rust. A fast, vanilla-accurate desktop client.
@@ -4774,7 +4798,7 @@
 - [NaGaa95/lswtcs_nx](https://github.com/NaGaa95/lswtcs_nx) - Port of Lego Star Wars: The Complete Saga for Switch.
 - [NaGaa95/gtasa_nx](https://github.com/NaGaa95/gtasa_nx) - Port of GTA San Andreas for Switch.
 - [NaGaa95/hl2_nx](https://github.com/NaGaa95/hl2_nx) - Port of Half Life 2 for Switch.
-- [burnSYMBOL/PanGalacticMonkey](https://github.com/burnSYMBOL/PanGalacticMonkey) - World's smallest modern Android TV web browser* (Slim, 113 KB) and first TV browser with Chrome extensions* (Hefty). Chunky runs Firefox add-ons. Free, open source, made for the Fire TV, Firestick, Go
+- [burnSYMBOL/PanGalacticMonkey](https://github.com/burnSYMBOL/PanGalacticMonkey) - World's smallest modern Android TV web browser* (Slim, 120 KB) and first TV browser with Chrome extensions* (Hefty). Chunky runs Firefox add-ons. Free, open source, for Fire TV, Firestick, Google TV, 
 - [Klevico/Monet-Launcher](https://github.com/Klevico/Monet-Launcher) - An Android TV launcher with dynamic colors. APK downloads for sideloading on devices the Play Store marks as unsupported.
 - [haaihond/Nuvio-Wiki](https://github.com/haaihond/Nuvio-Wiki) - The unofficial, community-maintained wiki and documentation hub for Nuvio. Explore setup guides, features, and troubleshooting for Android, iOS. and Desktop Live at https://nuvio.wiki/
 - [NaGaa95/gdash_nx](https://github.com/NaGaa95/gdash_nx) - Port of Geometry Dash for Switch.
@@ -4927,7 +4951,7 @@
 - [Karan1155-op/mpv-modernP](https://github.com/Karan1155-op/mpv-modernP) - A highly optimized, battery-friendly OSC and File Browser for MPV player. Built for zero background processing and seamless binging.
 - [nekoxuee/hayase-osc](https://github.com/nekoxuee/hayase-osc) - mpv osc that mimics hayase's player ui
 - [TimonCantCode/acestreamz](https://github.com/TimonCantCode/acestreamz) - 
-- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) - "AI-Trader: 100% Fully-Automated Agent-Native Trading"
+- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) - AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 - [SpiderLabs/Responder](https://github.com/SpiderLabs/Responder) - Responder is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication
 - [lgandx/Responder](https://github.com/lgandx/Responder) - Responder is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication
 - [JeoCrypto/arcus_ode_lab](https://github.com/JeoCrypto/arcus_ode_lab) - A public model-forensics lab for Augusta Labs' Ode Triunfal challenge. Built to reverse-engineer the checkpoint, inspect tokenizer behavior, probe prompts, score candidates, and document uncertainty.
@@ -5064,7 +5088,6 @@
 - [wuplayapp/wuplay-releases](https://github.com/wuplayapp/wuplay-releases) - WuPlay for Android TV — releases and issue tracker
 - [Matroxt/one-pace-to-plex](https://github.com/Matroxt/one-pace-to-plex) - Guide to adapt One Pace releases to a format Plex can use
 - [haaihond/Trakt-Nuvio-Bridge](https://github.com/haaihond/Trakt-Nuvio-Bridge) - A web bridge for syncing Trakt watched history, playback progress, watchlist, and collection data into Nuvio Sync.
-- [ProdigyV21/ARVIO](https://github.com/ProdigyV21/ARVIO) - ARVIO - A poweful All-In-One mediahub with a modern and beautiful interface.
 - [techuhak/Nuvio-Account-Manager](https://github.com/techuhak/Nuvio-Account-Manager) - 
 - [Inside4ndroid/M3U-XCAPI-EPG-IPTV-Stremio](https://github.com/Inside4ndroid/M3U-XCAPI-EPG-IPTV-Stremio) - A feature‑rich, configurable Stremio addon that ingests IPTV M3U playlists and optional EPG (XMLTV) guide data – with built‑in Xtream Codes API support, encrypted configuration tokens, caching (LRU + 
 - [kost/dvcs-ripper](https://github.com/kost/dvcs-ripper) - Rip web accessible (distributed) version control systems: SVN/GIT/HG...
@@ -5659,7 +5682,7 @@
 - [rhazdon/hugo-theme-hello-friend-ng](https://github.com/rhazdon/hugo-theme-hello-friend-ng) - Pretty basic theme for Hugo that covers all of the essentials. All you have to do is start typing!
 - [coolapso/hugo-theme-terminalcv](https://github.com/coolapso/hugo-theme-terminalcv) - An easy to setup and (almost) fully customizable command line style CV theme for HUGO
 - [f14myy/myglyph](https://github.com/f14myy/myglyph) - Get full access and customization of your glyph interface
-- [pwncollege/dojo](https://github.com/pwncollege/dojo) - Infrastructure powering the pwn.college dojo
+- [pwncollege/pwncollege](https://github.com/pwncollege/pwncollege) - Infrastructure powering the pwn.college dojo
 - [angr/angr](https://github.com/angr/angr) - A powerful and user-friendly binary analysis platform!
 - [rodrig20/rustyocr](https://github.com/rodrig20/rustyocr) - A Rust-based tool that captures text from the screen using OCR
 - [programminghoch10/ReVancedRepackaged](https://github.com/programminghoch10/ReVancedRepackaged) - ReVanced, but patched locally.
@@ -6612,7 +6635,7 @@
 - [HackTricks-wiki/hacktricks](https://github.com/HackTricks-wiki/hacktricks) - Welcome to the page where you will find each trick/technique/whatever I have learnt in CTFs, real life apps, and reading researches and news.
 - [MohsenBg/bgscan](https://github.com/MohsenBg/bgscan) - bgscan is multi‑protocol scanner with a modular chained engine and interactive BubbleTea terminal UI.
 - [blackhillsinfosec/WifiForge](https://github.com/blackhillsinfosec/WifiForge) - WifiForge is a tool developed by Black Hills InfoSec to help train Pentesters on different Wi-Fi attack vectors and Wireless capabilities.
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [frankheat/noxen](https://github.com/frankheat/noxen) - Android IPC interception & attack-surface mapping
 - [Ragnt/AngryOxide](https://github.com/Ragnt/AngryOxide) - 802.11 Attack Tool
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. 🧡
@@ -6812,6 +6835,7 @@
 
 ## programming-language 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [ganelson/inform](https://github.com/ganelson/inform) - The core software distribution for the Inform 7 programming language.
 - [JetBrains/kotlin](https://github.com/JetBrains/kotlin) - The Kotlin Programming Language.
 
@@ -6861,7 +6885,7 @@
 - [borgmatic-collective/borgmatic](https://github.com/borgmatic-collective/borgmatic) - Mirror of borgmatic: Simple, configuration-driven backup software for servers and workstations
 - [ellite/scrob](https://github.com/ellite/scrob) - Scrob - Self-hosted media tracking app. It syncs your libraries from Jellyfin, Plex, and Emby, tracks your watch history, ratings, and personal lists - Your own private Letterboxd + Trakt
 - [RileyXX/TMDB-Trakt-Syncer](https://github.com/RileyXX/TMDB-Trakt-Syncer) - A python script that syncs user watchlist and ratings for Movies, TV Shows and Episodes both ways between Trakt and TMDB.
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [ergrelet/themida-unmutate](https://github.com/ergrelet/themida-unmutate) - Static deobfuscator for Themida, WinLicense and Code Virtualizer 3.x's mutation-based obfuscation.
 - [wger-project/wger](https://github.com/wger-project/wger) - Self hosted FLOSS fitness/workout, nutrition and weight tracker
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. 🧡
@@ -6955,7 +6979,7 @@
 ## python3 
 
 - [Aravindha1234u/DisCTF](https://github.com/Aravindha1234u/DisCTF) - Discord Bot for Realtime Updates from CTFd
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [Y0oshi/Cursor-Trial-Reset](https://github.com/Y0oshi/Cursor-Trial-Reset) - Bypass Cursor IDE trial limits automatically. Updated for Cursor 2.x and 0.45+
 - [fit-project/fit](https://github.com/fit-project/fit) - FIT is a modular suite of Python applications for digital forensic acquisition of online contents such as web pages, emails, social media, and more. Each module can run independently or as part of the
 - [Gallopsled/pwntools](https://github.com/Gallopsled/pwntools) - CTF framework and exploit development library
@@ -7108,7 +7132,7 @@
 - [liamg/traitor](https://github.com/liamg/traitor) - :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock
 - [nicocha30/ligolo-ng](https://github.com/nicocha30/ligolo-ng) - An advanced, yet simple, tunneling/pivoting tool that uses a TUN interface.
 - [NH-RED-TEAM/RustHound](https://github.com/NH-RED-TEAM/RustHound) - Active Directory data ingestor for BloodHound Legacy written in Rust. 🦀
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [edoardottt/awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) - A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more
 - [bettercap/bettercap](https://github.com/bettercap/bettercap) - The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
 - [swisskyrepo/InternalAllTheThings](https://github.com/swisskyrepo/InternalAllTheThings) - Active Directory and Internal Pentest Cheatsheets
@@ -7131,7 +7155,7 @@
 ## reverse-engineering 
 
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Releases
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) - Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
 - [zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go) - Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal,
 - [dmaivel/ntoseye](https://github.com/dmaivel/ntoseye) - WinDbg-like Windows kernel debugger for Linux, macOS, and Windows
@@ -7205,6 +7229,7 @@
 
 ## rust 
 
+- [stwbzy/SnailXR](https://github.com/stwbzy/SnailXR) - Wireless PC VR streaming from Linux to Meta Quest — standalone OpenVR runtime (no SteamVR), zero-copy Vulkan DMA-BUF, VA-API/NVENC, SSW, and FBT
 - [Z1xus/open-svpflow](https://github.com/Z1xus/open-svpflow) - An SVPFlow reimplementation.
 - [quanliew28/baremetal.llm](https://github.com/quanliew28/baremetal.llm) - We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your
 - [antigravity-hub/Antigravity-Shield](https://github.com/antigravity-hub/Antigravity-Shield) - 🛡️ Hardened, anti-ban AI account manager & proxy gateway for Antigravity & Gemini. Eliminates 403 Forbidden issues, prevents sandbox detection, and supports Claude Code & Cursor.
@@ -7447,6 +7472,7 @@
 
 ## self-hosted 
 
+- [YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii) - Security-first, self-hosted MCP server and CLI for Firefly III — 152 operations behind 5 scoped MCP tools or the firefly-cli command, with stdio and authenticated HTTP.
 - [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
 - [zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go) - Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal,
 - [marvinvr/docktail](https://github.com/marvinvr/docktail) - Label-based Tailscale Services for Docker containers
@@ -7587,7 +7613,7 @@
 ## sqlite 
 
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-- [kalink0/crush-forensics](https://github.com/kalink0/crush-forensics) - Open-source desktop workbench for digital forensic analysis. Inspect ZIP/TAR/7z/UFDR archives, raw disk images/EWF, and iTunes/Android backups. Parse and view ABX, SQLite, SEGB, (B)PLIST, REALM, Proto
+- [kalink0/crush-forensics](https://github.com/kalink0/crush-forensics) - Open-source desktop workbench for digital forensic analysis. Browse ZIP/TAR/7z archives, UFDR/UFD extractions, iTunes/Android backups, L01/AD1 and raw/E01 disk images in place. View SQLite (WAL, SQLCi
 - [borgmatic-collective/borgmatic](https://github.com/borgmatic-collective/borgmatic) - Mirror of borgmatic: Simple, configuration-driven backup software for servers and workstations
 - [FuzzyGrim/Yamtrack](https://github.com/FuzzyGrim/Yamtrack) - A self hosted media tracker.
 - [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
@@ -7622,6 +7648,7 @@
 
 ## swift 
 
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
 - [harkhowalia-1/MacSubsystemForAndroid](https://github.com/harkhowalia-1/MacSubsystemForAndroid) - Run Android apps on your Mac like Mac apps: each in its own window with its own Dock icon, on Apple silicon. Notifications, game controllers, privacy controls. Free & open source (LineageOS + QEMU + s
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 - [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) - :iphone: Collaborative List of Open-Source iOS Apps
@@ -7631,7 +7658,7 @@
 
 ## swiftui 
 
-- [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official
+- [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer. Public repo archived at v2.3.5; v3.0+ official builds & updates via Afdian (afdian.com/a/mengangs) & @ipadn_bot (works with or without Telegram); announcement
 - [harkhowalia-1/MacSubsystemForAndroid](https://github.com/harkhowalia-1/MacSubsystemForAndroid) - Run Android apps on your Mac like Mac apps: each in its own window with its own Dock icon, on Apple silicon. Notifications, game controllers, privacy controls. Free & open source (LineageOS + QEMU + s
 - [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) - :iphone: Collaborative List of Open-Source iOS Apps
 
@@ -7818,6 +7845,7 @@
 
 ## typescript 
 
+- [YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii) - Security-first, self-hosted MCP server and CLI for Firefly III — 152 operations behind 5 scoped MCP tools or the firefly-cli command, with stdio and authenticated HTTP.
 - [miurla/morphic](https://github.com/miurla/morphic) - An AI-powered search engine with a generative UI
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [CaviraOSS/PageLM](https://github.com/CaviraOSS/PageLM) - PageLM is a community driven version of NotebookLM & a education platform that transforms study materials into interactive resources like quizzes, flashcards, notes, and podcasts.
@@ -7966,6 +7994,10 @@
 - [iv-org/invidious](https://github.com/iv-org/invidious) - Invidious is an alternative front-end to YouTube
 - [HatScripts/youtube-auto-liker](https://github.com/HatScripts/youtube-auto-liker) - A userscript that automatically likes 👍 each video you watch on YouTube ▶️
 - [mpv-player/mpv](https://github.com/mpv-player/mpv) - 🎥 Command line media player
+
+## video-generation 
+
+- [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) - Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API.
 
 ## vim 
 
@@ -8137,7 +8169,7 @@
 - [Vnnc1/MK8-online](https://github.com/Vnnc1/MK8-online) - Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no 
 - [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs) - Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Silicon macOS, Linux, and Windows.
 - [EchoMusicApp/Desktop](https://github.com/EchoMusicApp/Desktop) - Official native desktop client for Echo Music (macOS, Windows, Linux).
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Releases
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [nessli420/aurora](https://github.com/nessli420/aurora) - A highly advanced and customizable native Android, Windows and Linux music player that supports playback from Navidrome, Jellyfin, Plex, Local Files, acts as a YouTube Music, SoundCloud, Apple Music a
 - [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) - Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
 - [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
@@ -8314,6 +8346,7 @@
 
 ## xcode 
 
+- [Cooooper/tridock](https://github.com/Cooooper/tridock) - Build, cross-compile, sign, audit & USB-install real iOS (.xcodeproj + CocoaPods), Android & HarmonyOS apps on pure Linux — no Mac, no Xcode, zero Python deps.
 - [SafeExamBrowser/seb-mac](https://github.com/SafeExamBrowser/seb-mac) - Safe Exam Browser for macOS and iOS
 - [hiberbee/themes](https://github.com/hiberbee/themes) - Dark color schemes for Jetbrains IDEs
 
